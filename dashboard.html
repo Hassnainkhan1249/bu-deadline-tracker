@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BU Deadline Tracker Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div>
+        <h1>BU Deadline Tracker</h1>
+        <p>Unified assignment deadline dashboard for Bahria LMS</p>
+      </div>
+      <button id="refreshBtn">Refresh Current LMS Page</button>
+    </header>
+
+    <section class="overview">
+      <div class="box">
+        <span id="totalCount">0</span>
+        <small>Total</small>
+      </div>
+      <div class="box">
+        <span id="pendingCount">0</span>
+        <small>Pending</small>
+      </div>
+      <div class="box">
+        <span id="dueSoonCount">0</span>
+        <small>Due in 48h</small>
+      </div>
+      <div class="box danger">
+        <span id="missedCount">0</span>
+        <small>Missed</small>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input id="searchInput" type="text" placeholder="Search assignment or course..." />
+      <select id="courseFilter">
+        <option value="">All Courses</option>
+      </select>
+      <select id="statusFilter">
+        <option value="">All Status</option>
+        <option value="pending">Pending</option>
+        <option value="dueSoon">Due Soon</option>
+        <option value="missed">Missed</option>
+        <option value="submitted">Submitted</option>
+      </select>
+      <button id="exportBtn">Export CSV</button>
+      <button id="clearBtn" class="danger-btn">Clear</button>
+    </section>
+
+    <section class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Course</th>
+            <th>Assignment</th>
+            <th>Deadline</th>
+            <th>Status</th>
+            <th>Submission</th>
+            <th>Marks</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="assignmentTable">
+          <tr>
+            <td colspan="7" class="empty">No assignments found.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

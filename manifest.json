@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "BU Deadline Tracker",
+  "version": "1.0.0",
+  "description": "Track Bahria University LMS assignment deadlines in one fast dashboard.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://lms.bahria.edu.pk/*",
+    "http://lms.bahria.edu.pk/*",
+    "https://cms.bahria.edu.pk/*",
+    "http://cms.bahria.edu.pk/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "BU Deadline Tracker",
+    "default_popup": "popup.html"
+  }
+}

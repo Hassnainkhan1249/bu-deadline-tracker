@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BU Deadline Tracker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Pending Assignments</h1>
+        <p id="summaryText">Loading deadlines...</p>
+      </div>
+      <button id="refreshBtn" class="refresh-btn">↻ Refresh</button>
+    </header>
+
+    <section class="stats">
+      <div class="stat">
+        <span id="pendingCount">0</span>
+        <small>Pending</small>
+      </div>
+      <div class="stat">
+        <span id="dueSoonCount">0</span>
+        <small>Due Soon</small>
+      </div>
+      <div class="stat">
+        <span id="missedCount">0</span>
+        <small>Missed</small>
+      </div>
+    </section>
+
+    <div class="last-sync" id="lastSyncText">
+      Last sync: Not synced yet
+    </div>
+
+    <main id="assignmentList" class="assignment-list">
+      <div class="empty">No assignments found yet.</div>
+    </main>
+
+    <footer class="footer">
+      <button id="dashboardBtn">Open Dashboard</button>
+      <button id="openLmsBtn">Open LMS</button>
+      <button id="clearBtn" class="danger">Clear</button>
+    </footer>
+
+    <p class="tip">
+      Tip: Open LMS Assignments page once, then click Refresh.
+    </p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
